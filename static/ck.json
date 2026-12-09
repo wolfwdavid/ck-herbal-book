@@ -1,0 +1,15 @@
+{
+	"slug": "herbal-book",
+	"name": "Herbal and Ritual Book",
+	"version": "1.0.0",
+	"blurb": "A book of about 87 herb entries covering rituals, glamour magic and spiritual properties, with a disclaimer, dedication and introduction.",
+	"repo": "wolfwdavid/ck-herbal-book",
+	"live": "https://wolfwdavid.github.io/ck-herbal-book/",
+	"data": {
+		"kind": "collection",
+		"notes": 0,
+		"images": 0,
+		"documents": 90,
+		"media": 0
+	}
+}

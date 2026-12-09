@@ -1,0 +1,465 @@
+{
+	"slug": "herbal-book",
+	"name": "Herbal and Ritual Book",
+	"blurb": "A book of about 87 herb entries covering rituals, glamour magic and spiritual properties, with a disclaimer, dedication and introduction.",
+	"accent": "#a0303f",
+	"repo": "wolfwdavid/ck-herbal-book",
+	"driveFolders": [],
+	"notes": [],
+	"images": [],
+	"documents": [
+		{
+			"name": "A1_LLF_Disclaimer_Protective_Ward.pdf",
+			"href": "files/de85cd-A1_LLF_Disclaimer_Protective_Ward.pdf",
+			"size": "180 KB"
+		},
+		{
+			"name": "A2_LLF_Dedication.pdf",
+			"href": "files/06453d-A2_LLF_Dedication.pdf",
+			"size": "180 KB"
+		},
+		{
+			"name": "A3_LLF_Introduction.pdf",
+			"href": "files/2da37d-A3_LLF_Introduction.pdf",
+			"size": "342 KB"
+		},
+		{
+			"name": "Adam_and_Eve_Root_Glamour_Magic_Properties_and_Rituals.pdf",
+			"href": "files/90387f-Adam_and_Eve_Root_Glamour_Magic_Properties_and_Rituals.pdf",
+			"size": "92 KB"
+		},
+		{
+			"name": "Agrimony_Herbal_Master_Rituals.pdf",
+			"href": "files/35d459-Agrimony_Herbal_Master_Rituals.pdf",
+			"size": "76 KB"
+		},
+		{
+			"name": "Alfalfa_Glamour_Magic_Properties_and_Rituals.pdf",
+			"href": "files/6502a7-Alfalfa_Glamour_Magic_Properties_and_Rituals.pdf",
+			"size": "93 KB"
+		},
+		{
+			"name": "AngelicaRoot_Magical_Properties_and_Rituals.pdf",
+			"href": "files/4e1f6d-AngelicaRoot_Magical_Properties_and_Rituals.pdf",
+			"size": "94 KB"
+		},
+		{
+			"name": "Angelica_Root_Herbal_Master_Rituals.pdf",
+			"href": "files/855472-Angelica_Root_Herbal_Master_Rituals.pdf",
+			"size": "76 KB"
+		},
+		{
+			"name": "Arnica_Spiritual_Properties_and_Rituals.pdf",
+			"href": "files/c8cc8d-Arnica_Spiritual_Properties_and_Rituals.pdf",
+			"size": "92 KB"
+		},
+		{
+			"name": "Astragalus_Spiritual_Properties_and_Rituals.pdf",
+			"href": "files/3ac490-Astragalus_Spiritual_Properties_and_Rituals.pdf",
+			"size": "92 KB"
+		},
+		{
+			"name": "Balm_of_Gilead_Herbal_Master_Rituals.pdf",
+			"href": "files/14b1c7-Balm_of_Gilead_Herbal_Master_Rituals.pdf",
+			"size": "76 KB"
+		},
+		{
+			"name": "Bay_Leaf_Herbal_Master_Rituals.pdf",
+			"href": "files/8f35fa-Bay_Leaf_Herbal_Master_Rituals.pdf",
+			"size": "76 KB"
+		},
+		{
+			"name": "Bitter_Kola_Master_Rituals_Brand_Watermarked.pdf",
+			"href": "files/c13ea1-Bitter_Kola_Master_Rituals_Brand_Watermarked.pdf",
+			"size": "77 KB"
+		},
+		{
+			"name": "Bitter_Leaf_Master_Rituals_Brand.pdf",
+			"href": "files/1e84da-Bitter_Leaf_Master_Rituals_Brand.pdf",
+			"size": "83 KB"
+		},
+		{
+			"name": "Black_Seed_Master_Rituals_Brand.pdf",
+			"href": "files/78284c-Black_Seed_Master_Rituals_Brand.pdf",
+			"size": "83 KB"
+		},
+		{
+			"name": "Black_Walnut_Hull_Master_Rituals_Brand.pdf",
+			"href": "files/94b978-Black_Walnut_Hull_Master_Rituals_Brand.pdf",
+			"size": "83 KB"
+		},
+		{
+			"name": "BlueLotus_Glamour_Magic_Masterpiece.pdf",
+			"href": "files/c0f616-BlueLotus_Glamour_Magic_Masterpiece.pdf",
+			"size": "91 KB"
+		},
+		{
+			"name": "Borage_Blue_Spiritual_Properties_and_Rituals.pdf",
+			"href": "files/cc3502-Borage_Blue_Spiritual_Properties_and_Rituals.pdf",
+			"size": "92 KB"
+		},
+		{
+			"name": "Bugleweed_Spiritual_Properties_and_Rituals.pdf",
+			"href": "files/8e17f0-Bugleweed_Spiritual_Properties_and_Rituals.pdf",
+			"size": "92 KB"
+		},
+		{
+			"name": "Burdock_Root_Herbal_Master_Rituals.pdf",
+			"href": "files/21ac99-Burdock_Root_Herbal_Master_Rituals.pdf",
+			"size": "76 KB"
+		},
+		{
+			"name": "Calamus_Root_Master_Rituals_Brand_Watermarked.pdf",
+			"href": "files/38e6b4-Calamus_Root_Master_Rituals_Brand_Watermarked.pdf",
+			"size": "76 KB"
+		},
+		{
+			"name": "Calendula_Herbal_Master_Rituals.pdf",
+			"href": "files/2c4020-Calendula_Herbal_Master_Rituals.pdf",
+			"size": "76 KB"
+		},
+		{
+			"name": "Calendula_Spiritual_Properties_and_Rituals.pdf",
+			"href": "files/88de80-Calendula_Spiritual_Properties_and_Rituals.pdf",
+			"size": "92 KB"
+		},
+		{
+			"name": "California_Poppy_Spiritual_Properties_and_Rituals.pdf",
+			"href": "files/96a4f2-California_Poppy_Spiritual_Properties_and_Rituals.pdf",
+			"size": "92 KB"
+		},
+		{
+			"name": "Cascara_Sagrada_Herbal_Master_Rituals.pdf",
+			"href": "files/8bc155-Cascara_Sagrada_Herbal_Master_Rituals.pdf",
+			"size": "76 KB"
+		},
+		{
+			"name": "Catnip_Glamour_Magic_Masterpiece.pdf",
+			"href": "files/29081a-Catnip_Glamour_Magic_Masterpiece.pdf",
+			"size": "91 KB"
+		},
+		{
+			"name": "CatsClaw_Spiritual_Properties_and_Rituals.pdf",
+			"href": "files/959017-CatsClaw_Spiritual_Properties_and_Rituals.pdf",
+			"size": "92 KB"
+		},
+		{
+			"name": "Cats_Eye_Seeds_Master_Rituals_Brand_Watermarked.pdf",
+			"href": "files/d2f73c-Cats_Eye_Seeds_Master_Rituals_Brand_Watermarked.pdf",
+			"size": "76 KB"
+		},
+		{
+			"name": "Chickweed_Spiritual_Properties_and_Rituals.pdf",
+			"href": "files/3f9638-Chickweed_Spiritual_Properties_and_Rituals.pdf",
+			"size": "92 KB"
+		},
+		{
+			"name": "Coconut_Master_Rituals_Brand_Watermarked.pdf",
+			"href": "files/418294-Coconut_Master_Rituals_Brand_Watermarked.pdf",
+			"size": "76 KB"
+		},
+		{
+			"name": "Coltsfoot_Spiritual_Properties_and_Rituals.pdf",
+			"href": "files/194aa7-Coltsfoot_Spiritual_Properties_and_Rituals.pdf",
+			"size": "92 KB"
+		},
+		{
+			"name": "Comfrey_Glamour_Magic_Properties_and_Rituals.pdf",
+			"href": "files/0cb676-Comfrey_Glamour_Magic_Properties_and_Rituals.pdf",
+			"size": "92 KB"
+		},
+		{
+			"name": "Damiana_Glamour_Magic_Masterpiece.pdf",
+			"href": "files/f0c52e-Damiana_Glamour_Magic_Masterpiece.pdf",
+			"size": "89 KB"
+		},
+		{
+			"name": "Dandelion_Root_Master_Rituals_Brand_Watermarked.pdf",
+			"href": "files/5cfedd-Dandelion_Root_Master_Rituals_Brand_Watermarked.pdf",
+			"size": "76 KB"
+		},
+		{
+			"name": "Deers_Tongue_Court_Case_Master_Rituals.pdf",
+			"href": "files/1bf96e-Deers_Tongue_Court_Case_Master_Rituals.pdf",
+			"size": "76 KB"
+		},
+		{
+			"name": "Devils_Claw_Master_Rituals_Brand_Watermarked.pdf",
+			"href": "files/447bdd-Devils_Claw_Master_Rituals_Brand_Watermarked.pdf",
+			"size": "76 KB"
+		},
+		{
+			"name": "Devils_Shoestring_Master_Rituals_Brand_Watermarked.pdf",
+			"href": "files/7cee2b-Devils_Shoestring_Master_Rituals_Brand_Watermarked.pdf",
+			"size": "76 KB"
+		},
+		{
+			"name": "Do_As_I_Say_Leaf_Master_Rituals_Brand_Watermarked.pdf",
+			"href": "files/6a4655-Do_As_I_Say_Leaf_Master_Rituals_Brand_Watermarked.pdf",
+			"size": "76 KB"
+		},
+		{
+			"name": "Echinacea_Spiritual_Properties_and_Rituals.pdf",
+			"href": "files/8a3960-Echinacea_Spiritual_Properties_and_Rituals.pdf",
+			"size": "92 KB"
+		},
+		{
+			"name": "Evening_Primrose_Glamour_Magic_Properties_and_Rituals.pdf",
+			"href": "files/2bad96-Evening_Primrose_Glamour_Magic_Properties_and_Rituals.pdf",
+			"size": "92 KB"
+		},
+		{
+			"name": "Galangal_Root_Herbal_Master_Rituals.pdf",
+			"href": "files/e64b52-Galangal_Root_Herbal_Master_Rituals.pdf",
+			"size": "76 KB"
+		},
+		{
+			"name": "Hibiscus_Master_Rituals_Brand.pdf",
+			"href": "files/caa3bc-Hibiscus_Master_Rituals_Brand.pdf",
+			"size": "83 KB"
+		},
+		{
+			"name": "Hibiscus_Rituals_Brand.pdf",
+			"href": "files/1dcd7d-Hibiscus_Rituals_Brand.pdf",
+			"size": "80 KB"
+		},
+		{
+			"name": "High_John_Court_Case_Master_Rituals_Updated.pdf",
+			"href": "files/65087c-High_John_Court_Case_Master_Rituals_Updated.pdf",
+			"size": "76 KB"
+		},
+		{
+			"name": "Horse_Chestnut_Master_Rituals_Brand_Watermarked.pdf",
+			"href": "files/c1caa7-Horse_Chestnut_Master_Rituals_Brand_Watermarked.pdf",
+			"size": "76 KB"
+		},
+		{
+			"name": "Hyssop_Herbal_Master_Rituals.pdf",
+			"href": "files/e6c4ee-Hyssop_Herbal_Master_Rituals.pdf",
+			"size": "76 KB"
+		},
+		{
+			"name": "Hyssop_Spiritual_Properties_and_Rituals.pdf",
+			"href": "files/2bbec3-Hyssop_Spiritual_Properties_and_Rituals.pdf",
+			"size": "92 KB"
+		},
+		{
+			"name": "Jasmine_Glamour_Magic_Masterpiece.pdf",
+			"href": "files/995ddb-Jasmine_Glamour_Magic_Masterpiece.pdf",
+			"size": "92 KB"
+		},
+		{
+			"name": "Jasmine_Glamour_Magic_Properties_and_Rituals.pdf",
+			"href": "files/c9c55e-Jasmine_Glamour_Magic_Properties_and_Rituals.pdf",
+			"size": "92 KB"
+		},
+		{
+			"name": "JezebelRoot_Magical_Properties_and_Rituals.pdf",
+			"href": "files/5e5bc8-JezebelRoot_Magical_Properties_and_Rituals.pdf",
+			"size": "94 KB"
+		},
+		{
+			"name": "Lavender_Glamour_Magic_Masterpiece.pdf",
+			"href": "files/74fbcf-Lavender_Glamour_Magic_Masterpiece.pdf",
+			"size": "91 KB"
+		},
+		{
+			"name": "Lemongrass_Master_Rituals_Brand_Watermarked.pdf",
+			"href": "files/535c3a-Lemongrass_Master_Rituals_Brand_Watermarked.pdf",
+			"size": "76 KB"
+		},
+		{
+			"name": "Licorice_Root_Master_Rituals_Brand_Watermarked.pdf",
+			"href": "files/9e7449-Licorice_Root_Master_Rituals_Brand_Watermarked.pdf",
+			"size": "76 KB"
+		},
+		{
+			"name": "Little_John_to_Chew_Court_Case_Master_Rituals.pdf",
+			"href": "files/f9f171-Little_John_to_Chew_Court_Case_Master_Rituals.pdf",
+			"size": "76 KB"
+		},
+		{
+			"name": "Mandrake_Root_Master_Rituals_Brand_Watermarked.pdf",
+			"href": "files/cf0bd2-Mandrake_Root_Master_Rituals_Brand_Watermarked.pdf",
+			"size": "77 KB"
+		},
+		{
+			"name": "Marshmallow_Root_Spiritual_Properties_and_Rituals.pdf",
+			"href": "files/1e2aaa-Marshmallow_Root_Spiritual_Properties_and_Rituals.pdf",
+			"size": "92 KB"
+		},
+		{
+			"name": "MasterRoot_Magical_Properties_and_Rituals.pdf",
+			"href": "files/a2aaa8-MasterRoot_Magical_Properties_and_Rituals.pdf",
+			"size": "95 KB"
+		},
+		{
+			"name": "Milk_Thistle_Spiritual_Properties_and_Rituals.pdf",
+			"href": "files/776716-Milk_Thistle_Spiritual_Properties_and_Rituals.pdf",
+			"size": "92 KB"
+		},
+		{
+			"name": "Mimosa_Pudica_Spiritual_Properties_and_Rituals.pdf",
+			"href": "files/8e6fcc-Mimosa_Pudica_Spiritual_Properties_and_Rituals.pdf",
+			"size": "92 KB"
+		},
+		{
+			"name": "Miracle_Leaf_Master_Rituals_Brand.pdf",
+			"href": "files/cfdaa2-Miracle_Leaf_Master_Rituals_Brand.pdf",
+			"size": "83 KB"
+		},
+		{
+			"name": "Mugwort_Glamour_Magic_Properties_and_Rituals.pdf",
+			"href": "files/a1398d-Mugwort_Glamour_Magic_Properties_and_Rituals.pdf",
+			"size": "93 KB"
+		},
+		{
+			"name": "Mullein_Spiritual_Properties_and_Rituals.pdf",
+			"href": "files/2c5ac3-Mullein_Spiritual_Properties_and_Rituals.pdf",
+			"size": "92 KB"
+		},
+		{
+			"name": "Mustard_Seed_and_Burn_Rituals_OnePage.pdf",
+			"href": "files/d4f42f-Mustard_Seed_and_Burn_Rituals_OnePage.pdf",
+			"size": "77 KB"
+		},
+		{
+			"name": "Oregano_Spiritual_Properties_and_Rituals.pdf",
+			"href": "files/c5dd62-Oregano_Spiritual_Properties_and_Rituals.pdf",
+			"size": "92 KB"
+		},
+		{
+			"name": "OrrisRoot_QueenElizabeth_Magical_Properties_and_Rituals.pdf",
+			"href": "files/7e7351-OrrisRoot_QueenElizabeth_Magical_Properties_and_Rituals.pdf",
+			"size": "7 KB"
+		},
+		{
+			"name": "Passionflower_Spiritual_Properties_and_Rituals.pdf",
+			"href": "files/64df5a-Passionflower_Spiritual_Properties_and_Rituals.pdf",
+			"size": "92 KB"
+		},
+		{
+			"name": "Patchouli_Glamour_Magic_Masterpiece.pdf",
+			"href": "files/6f1a86-Patchouli_Glamour_Magic_Masterpiece.pdf",
+			"size": "91 KB"
+		},
+		{
+			"name": "Peppermint_Spiritual_Properties_and_Rituals.pdf",
+			"href": "files/cb888b-Peppermint_Spiritual_Properties_and_Rituals.pdf",
+			"size": "92 KB"
+		},
+		{
+			"name": "Pineapple_Sage_Spiritual_Properties_and_Rituals.pdf",
+			"href": "files/abc5fb-Pineapple_Sage_Spiritual_Properties_and_Rituals.pdf",
+			"size": "92 KB"
+		},
+		{
+			"name": "Plantain_Spiritual_Properties_and_Rituals.pdf",
+			"href": "files/bcfdc6-Plantain_Spiritual_Properties_and_Rituals.pdf",
+			"size": "92 KB"
+		},
+		{
+			"name": "Purslane_Master_Rituals_Brand.pdf",
+			"href": "files/2c5b39-Purslane_Master_Rituals_Brand.pdf",
+			"size": "83 KB"
+		},
+		{
+			"name": "Red_Sage_Glamour_Magic_Properties_and_Rituals.pdf",
+			"href": "files/d38270-Red_Sage_Glamour_Magic_Properties_and_Rituals.pdf",
+			"size": "92 KB"
+		},
+		{
+			"name": "Rose_Glamour_Magic_Masterpiece.pdf",
+			"href": "files/eb5cad-Rose_Glamour_Magic_Masterpiece.pdf",
+			"size": "89 KB"
+		},
+		{
+			"name": "Santa_Claus_Melon_Master_Rituals_Brand_Watermarked.pdf",
+			"href": "files/209b0a-Santa_Claus_Melon_Master_Rituals_Brand_Watermarked.pdf",
+			"size": "77 KB"
+		},
+		{
+			"name": "Sicklewort_Master_Rituals_Brand_Watermarked.pdf",
+			"href": "files/3c76fb-Sicklewort_Master_Rituals_Brand_Watermarked.pdf",
+			"size": "76 KB"
+		},
+		{
+			"name": "Skullcap_Glamour_Magic_Properties_and_Rituals.pdf",
+			"href": "files/3fe464-Skullcap_Glamour_Magic_Properties_and_Rituals.pdf",
+			"size": "92 KB"
+		},
+		{
+			"name": "Slippery_Elm_Court_Case_Master_Rituals_Updated.pdf",
+			"href": "files/f4b2e5-Slippery_Elm_Court_Case_Master_Rituals_Updated.pdf",
+			"size": "76 KB"
+		},
+		{
+			"name": "Sodom_Apple_Leaf_Master_Rituals_Brand_Watermarked.pdf",
+			"href": "files/cf3f54-Sodom_Apple_Leaf_Master_Rituals_Brand_Watermarked.pdf",
+			"size": "76 KB"
+		},
+		{
+			"name": "Solomons_Seal_Root_Herbal_Master_Rituals.pdf",
+			"href": "files/ce2785-Solomons_Seal_Root_Herbal_Master_Rituals.pdf",
+			"size": "76 KB"
+		},
+		{
+			"name": "St_Johns_Wort_Protection_and_Rituals.pdf",
+			"href": "files/688c65-St_Johns_Wort_Protection_and_Rituals.pdf",
+			"size": "92 KB"
+		},
+		{
+			"name": "The_Master_Alchemist_A_to_D.pdf",
+			"href": "files/452c82-The_Master_Alchemist_A_to_D.pdf",
+			"size": "6 KB"
+		},
+		{
+			"name": "The_Master_Alchemist_E_to_L.pdf",
+			"href": "files/b3edbd-The_Master_Alchemist_E_to_L.pdf",
+			"size": "10 KB"
+		},
+		{
+			"name": "The_Master_Alchemist_M_to_Z.pdf",
+			"href": "files/e22ab2-The_Master_Alchemist_M_to_Z.pdf",
+			"size": "17 KB"
+		},
+		{
+			"name": "Turmeric_Watermark_Corrected.pdf",
+			"href": "files/5e4025-Turmeric_Watermark_Corrected.pdf",
+			"size": "90 KB"
+		},
+		{
+			"name": "Vanilla_Glamour_Magic_Properties_and_Rituals.pdf",
+			"href": "files/851339-Vanilla_Glamour_Magic_Properties_and_Rituals.pdf",
+			"size": "92 KB"
+		},
+		{
+			"name": "Vervain_Glamour_Magic_Properties_and_Rituals.pdf",
+			"href": "files/4a0884-Vervain_Glamour_Magic_Properties_and_Rituals.pdf",
+			"size": "93 KB"
+		},
+		{
+			"name": "Violet_Master_Rituals_Brand_Watermarked.pdf",
+			"href": "files/4f640d-Violet_Master_Rituals_Brand_Watermarked.pdf",
+			"size": "76 KB"
+		},
+		{
+			"name": "Waterleaf_Master_Rituals_Brand.pdf",
+			"href": "files/c38f2e-Waterleaf_Master_Rituals_Brand.pdf",
+			"size": "83 KB"
+		},
+		{
+			"name": "Yarrow_Glamour_Magic_Masterpiece.pdf",
+			"href": "files/84f62b-Yarrow_Glamour_Magic_Masterpiece.pdf",
+			"size": "91 KB"
+		},
+		{
+			"name": "Yellow_Mustard_Seed_Rituals_Brand.pdf",
+			"href": "files/e2b88c-Yellow_Mustard_Seed_Rituals_Brand.pdf",
+			"size": "80 KB"
+		}
+	],
+	"media": [],
+	"other": [],
+	"privateCount": 0
+}
